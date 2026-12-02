@@ -1,0 +1,80 @@
+Task 1: Create GitHub repository
+What I did: Signed in to GitHub, created a new repository and added a README file.
+Settings or values used: Repository name = BSCS26097_ICT_project, README added.
+Problems and fixes: None.
+Result: Repository created.
+
+Task 2: Create api_keys.txt
+What I did: Created a txt file to store api keys.
+Settings or values used: File name = api_keys
+Problems and fixes: None.
+Result: File created.
+
+Task 3: Groq account and API key
+What I did: Signed up on groq, opened API Keys, created a key and saved it in api_keys.txt.
+Settings or values used: Key name = api key
+Problems and fixes: None.
+Result: get Groq API key
+
+Task 4: Pinecone account and API key
+What I did: Signed up on pinecone, get API Keys and saved the key in api_keys.txt.
+Settings or values used: Free plan.
+Problems and fixes: None.
+Result: get Pinecone API key.
+
+Task 5: Cloudflare account, token and Account ID
+What I did: Signed up on cloudflare, created an API token, copied the Account ID and checked the Text Embeddings models.
+Settings or values used: Model = @cf/baai/bge-large-en-v1.5 (1024 dimensions).
+Problems and fixes: None.
+Result: Token and Account ID obtained, correct model selected.
+
+Task 6: Open notebook and set up connections
+What I did: Uploaded pdf, open in drive. 
+Settings or values used: Notebook = set the name of collab.
+Problems and fixes: None
+Result: Notebook ready.
+
+Task 7: Pass the PDF and create embeddings
+What I did: Ran the install and import cells, uploaded the PDF, extracted the text, split it into chunks, created embeddings and stored them in Pinecone.
+Settings or values used: PDF = chunk_size=500, chunk_overlap=50, index = bscs-26097, dimension = 1024.
+Problems and fixes:None
+Result: 1253 chunks created and stored.
+
+Task 8: Write my own system prompt
+What I did: Wrote my prompt.
+Settings or values used: System prompt entered.
+Problems and fixes: None.
+Result: Chatbot uses my prompt.
+
+Task 9: Create three indexes with different chunk settings
+What I did: Built three indexes with different chunk sizes.
+Settings or values used:
+ - Setup A: chunk_size=200, chunk_overlap=20, chunks=3288, index=bscs26097-chunk200
+ - Setup B: chunk_size=500, chunk_overlap=50, chunks=1253, index=bscs-26097
+ - Setup C: chunk_size=1000, chunk_overlap=100, chunks=638, index=bscs26097-chunk1000
+Problems and fixes: None
+Result: All three indexes were created and are visible in the Pinecone dashboard.
+
+Task 10: Test all three indexes
+What I did: For each setup I pointed index to that Pinecone index, ran sections 4 and 5, asked the same question in a fresh chat, copied the answer and closed the chat with demo.close().
+Settings or values used: Question = "What is backpropagation and how does it work step by step?" Indexes = bscs26097-chunk200, bscs-26097, bscs26097-chunk1000.
+Problems and fixes: None
+Result: Answer the given questions. 
+
+Task 11: Clean notebook before sharing
+What I did: Delete all the api keys. 
+Settings or values used: Placeholders = YOUR_PINECONE_API_KEY, YOUR_GROQ_API_KEY, YOUR_CLOUDFLARE_API_TOKEN, YOUR_CLOUDFLARE_ACCOUNT_ID.
+Problems and fixes: None
+Result: Notebook has no real keys.
+
+Task 12: Keep a log file
+What I did: Wrote everything on log file.
+Settings used: File name = BSCS26097_ICT_log.txt.
+Problems and fixes: None.
+Result: Log file completed.
+
+Task 13: Push work to GitHub
+What I did: Push my work on GitHub.
+Settings or values used: Three files uploaded.
+Problems and fixes: None
+Result: Three files are in the repository.
